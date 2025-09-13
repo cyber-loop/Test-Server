@@ -46,10 +46,9 @@ Generate API Documentation
 
 If Doxygen is installed, you can generate documentation with:
     make doc
+Doxygen configuration is read from Doxyfile.in
 
-    Doxygen configuration is read from Doxyfile.in
-
-    Output will be generated in the build directory
+Output will be generated in the build directory
 
 Project Structure
 
